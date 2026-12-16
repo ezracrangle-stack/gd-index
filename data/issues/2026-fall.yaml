@@ -4,7 +4,7 @@ date: 2026-12
 number: 54
 pdf: https://business.columbia.edu/sites/default/files-efs/imce-uploads/Graham%20Doddsville%20Fall%202026%20Issue%20(Master)_12142026_vF.pdf
 pages: 69
-status: draft
+status: published
 
 items:
   - type: interview
@@ -16,7 +16,7 @@ items:
       - {name: Descartes Systems Group}
     topics: [international, quality-compounders, firm-building]
     summary: "Nearly 30 years at Dynamo in Rio, then a 2022 spin-out in London. Cristiano lays out his 3 parts of quality and makes the case for Localiza and Descartes Systems."
-    summary_status: draft
+    summary_status: approved
 
   - type: interview
     page: 17
@@ -27,7 +27,7 @@ items:
       - {name: Camurus}
     topics: [international, portfolio-construction, consumer, healthcare]
     summary: "A Norwegian in London who calls concentration an act of humility and sizes positions off his DCFs. His two big ideas are Games Workshop, the Warhammer company, and the Swedish drugmaker Camurus."
-    summary_status: draft
+    summary_status: approved
 
   - type: interview
     page: 29
@@ -38,7 +38,7 @@ items:
       - {name: Golar LNG}
     topics: [international, deep-value, macro]
     summary: "He took over the Bestinver portfolio at 27 and has spent decades in the 'graveyards' other investors skip. Francisco on 15x normalized earnings as his yardstick, CK Hutchison and Golar LNG."
-    summary_status: draft
+    summary_status: approved
 
   - type: pitches
     page: 38
@@ -51,7 +51,7 @@ items:
     students: [Tejas Choudhary, Aman Sidhant, Wyn Stopford, Sachin Parekh]
     context: "2026 Chicago Booth Investment Competition, 1st place"
     summary: "The largest US home broker after the Anywhere Real Estate deal. The team needs no housing recovery: costs are mostly fixed, so extra revenue falls almost straight to EBITDA."
-    summary_status: draft
+    summary_status: approved
 
   - type: pitch
     page: 40
@@ -60,7 +60,7 @@ items:
     students: [Arjun Narayan, Connor Gross, Runjia Yin, Saby Camhis]
     context: "2026 MIT Sloan Stock Pitch Competition, 1st place"
     summary: "Revenue is up 31% since 2021 and the stock is down 81%. The team bets on growing transaction margin dollars, a cost-cutting CEO and about $6B a year of buybacks while you wait."
-    summary_status: draft
+    summary_status: approved
 
   - type: pitch
     page: 42
@@ -69,7 +69,7 @@ items:
     students: [Kevin Ma, Richard Speiss, Varun Awasthi]
     context: "2026 Chicago Booth Credit Pitch Competition, 1st place"
     summary: "A credit pitch on Petco's 8.25% first-lien notes due 2031: priced like a B bond, levered like a BB, with in-store vet hospitals Chewy and Amazon can't copy."
-    summary_status: draft
+    summary_status: approved
 
   - type: pitch
     page: 44
@@ -78,7 +78,7 @@ items:
     students: [Cherry Lin, Parth Padmawar, Shefali Vijay]
     context: "2026 UNC Alpha Challenge, 1st place"
     summary: "A credit pitch on FICO's 6% notes due 2033. The team thinks the market overrates the VantageScore threat, and the businesses outside mortgage cover interest more than 2x on their own."
-    summary_status: draft
+    summary_status: approved
 
   - type: interview
     page: 46
@@ -90,7 +90,7 @@ items:
       - {name: Nu Holdings}
     topics: [international, technology, financials, firm-building]
     summary: "Two co-CIOs who met at Harvard and run a concentrated book of emerging market internet and financial companies. They walk through their primary research funnel and their two biggest positions, Sea Limited and Nu Holdings."
-    summary_status: draft
+    summary_status: approved
 
   - type: interview
     page: 58
@@ -103,7 +103,7 @@ items:
       - {name: Ryanair}
     topics: [international, management]
     summary: "Back for the first time since 2009, David still shows clients the philosophy slide he used in 2002. He looks back at ABB and Richemont and pitches AkzoNobel and Ryanair."
-    summary_status: draft
+    summary_status: approved
 
   - {type: other, page: 2, title: "Welcome letter"}
   - {type: other, page: 3, title: "Heilbrunn Center and CSIMA events"}
